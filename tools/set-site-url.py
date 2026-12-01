@@ -25,7 +25,7 @@ PAGES = [
     "index.html", "work.html", "approach.html", "writing.html", "research.html", "about.html",
     "work/case-intake.html", "work/case-taxonomy.html", "work/case-classification.html",
     "work/case-editorial.html", "work/case-platform.html", "work/case-artifact.html",
-    "work/case-training.html", "work/case-meta.html", "work/case-portfolio-method.html",
+    "work/case-training.html", "work/case-meta.html", "work/case-help-desk.html", "work/case-portfolio-method.html",
 ]
 # Kept for canonical/OG when opened directly, but noindex and out of the sitemap while the nav skips them.
 HIDDEN = ("work.html", "approach.html", "writing.html", "research.html")
