@@ -36,7 +36,7 @@ DNS at Namecheap (Domain List → Manage → Advanced DNS):
 
 ```
 index.html            home: selected work, open source, how I work (the nav's Work, Open Source, and Approach jump here)
-work/case-*.html      one page per piece: seven selected cases and two open-source ones
+work/case-*.html      one page per piece: eight selected cases and two open-source ones
 about.html            about
 work.html             the work on one page (hidden for now: noindex, out of the sitemap; open /work.html directly)
 approach.html         how I run AI enablement in loops (hidden for now, same way)
